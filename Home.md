@@ -8,7 +8,7 @@
 
 [こちら](Results)
 
-## LaTeX
+## TeX
 
  $\sum_{k=1}^{n}{k(k+1)}$ 
 
