@@ -10,7 +10,7 @@
 
 ## LaTeX
 
-$\sum_{k=1}^{n}{k(k+1)}$ 
+ $\sum_{k=1}^{n}{k(k+1)}$ 
 
 ## mermaid
 
